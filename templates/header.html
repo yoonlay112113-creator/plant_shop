@@ -1,0 +1,37 @@
+<!-- Header start -->
+    {% load static %}
+   <div class="header">
+        <div class="shop_name">
+            <h1><i class="fa-solid fa-tree" style="color: rgb(29, 155, 29);"></i></h1>
+            <h2>Green nest</h2>
+        </div>
+        <input type="checkbox" id="check"> 
+        <label for="check" class="checkbtn">
+            <i class="fa-solid fa-bars" style="color: rgb(11, 69, 17);"></i>
+        </label>
+        <div class="parts">
+            <a href="{% url 'HomePage' %}">Home</a>
+            <a href="{% url 'AboutPage' %}">About</a>
+            <a href="{% url 'PlantShopPage' %}">Plant</a>
+        </div>
+        <div class="sub_logo">
+            <p><i class="fa-brands fa-facebook" style="color: #08471d;"></i></p>
+            <p><i class="fa-brands fa-instagram" style="color: #08471d;"></i></p>
+            <p><i class="fa-brands fa-twitter" style="color: #08471d;"></i></p>
+        </div>
+   </div>
+   <!-- Header end -->
+    <!--Homepage_one start -->
+   <div class="home_pageone">
+        <img src="{% static 'image/indoor_plants.png' %}" alt="poster">
+        <div class="home_content">
+            <!-- <h3>Lorem ipsum, dolor sit amet consectetur.</h3> -->
+            <h1 class="one">Discover beautiful</h1>
+            <h1 class="two">indoor plants for every</h1>
+            <h1 class="three">corner of your home</h1>
+            <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni similique officiis</h4>
+            <h4>aliquid voluptates impedit omnis nisi ipsa maiores nam voluptas.</h4>
+            <button>Add to cart</button>
+        </div>
+   </div>
+   <!-- Homepage_one end -->
